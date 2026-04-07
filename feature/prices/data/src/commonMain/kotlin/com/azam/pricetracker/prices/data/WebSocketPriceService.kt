@@ -23,6 +23,8 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 
@@ -42,41 +44,46 @@ class WebSocketPriceService(
     private var sendJob: Job? = null
     private var receiveJob: Job? = null
     private var connectionJob: Job? = null
-    private var isRunning = false
 
+    // Thread-safe running flag
+    private val _isRunning = MutableStateFlow(false)
+
+    // Thread-safe price state
+    private val priceMutex = Mutex()
     private val currentPrices = mutableMapOf<String, Double>().apply {
         StockSymbols.all.forEach { put(it.symbol, it.basePrice) }
     }
 
     fun start() {
         if (connectionJob?.isActive == true) return
-        isRunning = true
+        _isRunning.value = true
         connectionJob = scope.launch {
             connectWithRetry()
         }
     }
 
     fun stop() {
-        isRunning = false
+        _isRunning.value = false
         sendJob?.cancel()
         receiveJob?.cancel()
         connectionJob?.cancel()
-        scope.launch {
-            try {
-                session?.close()
-            } catch (_: Exception) { }
-            session = null
-            _connectionState.value = ConnectionState.DISCONNECTED
+        // Close session synchronously — don't launch on a potentially-cancelled scope
+        val currentSession = session
+        session = null
+        _connectionState.value = ConnectionState.DISCONNECTED
+        if (currentSession != null) {
+            scope.launch {
+                try { currentSession.close() } catch (_: Exception) { }
+            }
         }
     }
 
     private suspend fun connectWithRetry() {
         var retryDelay = INITIAL_RETRY_DELAY_MS
 
-        while (isRunning) {
+        while (_isRunning.value) {
             try {
                 connect()
-                // If connect() returns normally (connection closed), reset retry delay
                 retryDelay = INITIAL_RETRY_DELAY_MS
             } catch (e: CancellationException) {
                 throw e
@@ -85,9 +92,8 @@ class WebSocketPriceService(
                 _connectionState.value = ConnectionState.ERROR
             }
 
-            if (!isRunning) break
+            if (!_isRunning.value) break
 
-            // Retry with exponential backoff
             Logger.d { "Reconnecting in ${retryDelay / 1000}s..." }
             _connectionState.value = ConnectionState.DISCONNECTED
             delay(retryDelay)
@@ -113,7 +119,6 @@ class WebSocketPriceService(
                             val update = json.decodeFromString<PriceUpdate>(text)
                             _priceUpdates.emit(update)
                         } catch (_: Exception) {
-                            // Ignore non-JSON frames (e.g. welcome messages from some echo servers)
                             Logger.d { "Ignoring non-JSON frame: ${text.take(50)}" }
                         }
                     }
@@ -132,22 +137,22 @@ class WebSocketPriceService(
             }
         }
 
-        // Wait for receive job to complete (connection closed)
         receiveJob?.join()
         sendJob?.cancel()
-
         Logger.d { "WebSocket connection closed" }
     }
 
     private suspend fun sendPriceUpdates(ws: WebSocketSession) {
         for (symbol in StockSymbols.all) {
-            val currentPrice = currentPrices[symbol.symbol] ?: symbol.basePrice
-            val changePercent = (kotlin.random.Random.nextDouble() - 0.5) * 0.04
-            val newPrice = (currentPrice * (1 + changePercent))
-                .coerceAtLeast(0.01)
-                .let { (it * 100).toLong() / 100.0 }
-
-            currentPrices[symbol.symbol] = newPrice
+            val newPrice = priceMutex.withLock {
+                val currentPrice = currentPrices[symbol.symbol] ?: symbol.basePrice
+                val changePercent = (kotlin.random.Random.nextDouble() - 0.5) * 0.04
+                val price = (currentPrice * (1 + changePercent))
+                    .coerceAtLeast(0.01)
+                    .let { (it * 100).toLong() / 100.0 }
+                currentPrices[symbol.symbol] = price
+                price
+            }
 
             val update = PriceUpdate(
                 symbol = symbol.symbol,
@@ -162,7 +167,7 @@ class WebSocketPriceService(
                 throw e
             } catch (e: Exception) {
                 Logger.w { "Failed to send update for ${symbol.symbol}: ${e.message}" }
-                return // Stop sending if connection is broken
+                return
             }
         }
     }

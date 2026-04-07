@@ -9,6 +9,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -18,7 +19,16 @@ class PriceRepositoryImpl(
     private val scope: CoroutineScope,
 ) : PriceRepository {
 
-    private val _prices = MutableStateFlow<List<StockPrice>>(emptyList())
+    private val _prices = MutableStateFlow(
+        StockSymbols.all.map { symbol ->
+            StockPrice(
+                symbol = symbol.symbol,
+                price = symbol.basePrice,
+                previousPrice = symbol.basePrice,
+                timestamp = 0L,
+            )
+        }.sortedByDescending { it.price }
+    )
     override val prices: StateFlow<List<StockPrice>> = _prices.asStateFlow()
 
     override val connectionState: StateFlow<ConnectionState> = priceService.connectionState
@@ -26,40 +36,29 @@ class PriceRepositoryImpl(
     private val _isFeedActive = MutableStateFlow(false)
     override val isFeedActive: StateFlow<Boolean> = _isFeedActive.asStateFlow()
 
-    private val priceMap = mutableMapOf<String, StockPrice>()
-
     init {
-        // Initialize with base prices
-        StockSymbols.all.forEach { symbol ->
-            priceMap[symbol.symbol] = StockPrice(
-                symbol = symbol.symbol,
-                price = symbol.basePrice,
-                previousPrice = symbol.basePrice,
-                timestamp = 0L,
-            )
-        }
-        _prices.value = priceMap.values.sortedByDescending { it.price }
-
-        // Observe price updates from WebSocket
         scope.launch {
             priceService.priceUpdates.collect { update ->
-                val existing = priceMap[update.symbol]
-                val updatedPrice = StockPrice(
-                    symbol = update.symbol,
-                    price = update.price,
-                    previousPrice = existing?.price ?: update.price,
-                    timestamp = update.timestamp,
-                )
-                priceMap[update.symbol] = updatedPrice
-                _prices.update {
-                    priceMap.values.sortedByDescending { it.price }
+                _prices.update { currentList ->
+                    val existing = currentList.find { it.symbol == update.symbol }
+                    val updatedPrice = StockPrice(
+                        symbol = update.symbol,
+                        price = update.price,
+                        previousPrice = existing?.price ?: update.price,
+                        timestamp = update.timestamp,
+                    )
+                    currentList
+                        .map { if (it.symbol == update.symbol) updatedPrice else it }
+                        .sortedByDescending { it.price }
                 }
             }
         }
     }
 
     override fun observePriceForSymbol(symbol: String): Flow<StockPrice?> {
-        return prices.map { list -> list.find { it.symbol == symbol } }
+        return prices
+            .map { list -> list.find { it.symbol == symbol } }
+            .distinctUntilChanged()
     }
 
     override suspend fun startFeed() {

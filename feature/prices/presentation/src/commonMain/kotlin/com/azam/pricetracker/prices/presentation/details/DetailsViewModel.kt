@@ -8,10 +8,11 @@ import com.azam.pricetracker.prices.domain.StockSymbols
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
-import kotlinx.coroutines.launch
 
 class DetailsViewModel(
     private val priceRepository: PriceRepository,
@@ -25,10 +26,15 @@ class DetailsViewModel(
     private val _state = MutableStateFlow(DetailsState())
     val state = combine(
         _state,
+        priceRepository.observePriceForSymbol(symbol).filterNotNull().distinctUntilChanged(),
         priceRepository.connectionState,
         priceRepository.isFeedActive,
-    ) { currentState, connectionState, isFeedActive ->
+    ) { currentState, price, connectionState, isFeedActive ->
         currentState.copy(
+            currentPrice = price.price,
+            previousPrice = price.previousPrice,
+            priceChange = price.priceChange,
+            timestamp = price.timestamp,
             connectionState = connectionState,
             isFeedActive = isFeedActive,
         )
@@ -36,7 +42,6 @@ class DetailsViewModel(
         .onStart {
             if (!hasLoadedInitialData) {
                 loadSymbolInfo()
-                observePrice()
                 hasLoadedInitialData = true
             }
         }
@@ -60,23 +65,6 @@ class DetailsViewModel(
                 companyName = stockSymbol.name,
                 description = stockSymbol.description,
             )
-        }
-    }
-
-    private fun observePrice() {
-        viewModelScope.launch {
-            priceRepository.observePriceForSymbol(symbol).collect { price ->
-                if (price != null) {
-                    _state.update {
-                        it.copy(
-                            currentPrice = price.price,
-                            previousPrice = price.previousPrice,
-                            priceChange = price.priceChange,
-                            timestamp = price.timestamp,
-                        )
-                    }
-                }
-            }
         }
     }
 }

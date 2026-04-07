@@ -7,7 +7,6 @@ import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -15,8 +14,6 @@ import kotlinx.coroutines.launch
 class FeedViewModel(
     private val priceRepository: PriceRepository,
 ) : ViewModel() {
-
-    private var hasLoadedInitialData = false
 
     private val _state = MutableStateFlow(FeedState())
     val state = combine(
@@ -31,11 +28,6 @@ class FeedViewModel(
             isFeedActive = isFeedActive,
         )
     }
-        .onStart {
-            if (!hasLoadedInitialData) {
-                hasLoadedInitialData = true
-            }
-        }
         .stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(5_000L),
@@ -58,7 +50,8 @@ class FeedViewModel(
 
     private fun toggleFeed() {
         viewModelScope.launch {
-            if (state.value.isFeedActive) {
+            // Read directly from repository to avoid stale stateIn value
+            if (priceRepository.isFeedActive.value) {
                 priceRepository.stopFeed()
             } else {
                 priceRepository.startFeed()

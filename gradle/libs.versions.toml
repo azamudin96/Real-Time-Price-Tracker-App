@@ -26,6 +26,7 @@ kermit = "2.1.0"
 
 # AndroidX
 androidx-activity = "1.13.0"
+androidx-lifecycle-process = "2.9.1"
 
 # Android
 compileSdk = "36"
@@ -63,6 +64,7 @@ kermit = { module = "co.touchlab:kermit", version.ref = "kermit" }
 
 # AndroidX
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidx-activity" }
+androidx-lifecycle-process = { module = "androidx.lifecycle:lifecycle-process", version.ref = "androidx-lifecycle-process" }
 
 # Testing
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }

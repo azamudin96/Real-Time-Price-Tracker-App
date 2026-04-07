@@ -54,6 +54,7 @@ import com.azam.pricetracker.prices.domain.ConnectionState
 import com.azam.pricetracker.prices.presentation.components.ConnectionStatusBanner
 import com.azam.pricetracker.prices.domain.PriceChange
 import com.azam.pricetracker.prices.domain.StockPrice
+import com.azam.pricetracker.prices.presentation.util.formatPrice
 import kotlinx.coroutines.delay
 import org.koin.compose.viewmodel.koinViewModel
 
@@ -202,7 +203,7 @@ private fun PriceRow(
 
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(
-                text = "$${String.format("%.2f", stockPrice.price)}",
+                text = "$${stockPrice.price.formatPrice()}",
                 style = MaterialTheme.typography.bodyLarge,
                 fontWeight = FontWeight.Medium,
             )

@@ -44,6 +44,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.azam.pricetracker.prices.domain.PriceChange
 import com.azam.pricetracker.prices.presentation.components.ConnectionStatusBanner
+import com.azam.pricetracker.prices.presentation.util.formatPrice
 import kotlinx.coroutines.delay
 import org.koin.compose.viewmodel.koinViewModel
 
@@ -192,7 +193,7 @@ private fun PriceCard(
                     )
                     Spacer(modifier = Modifier.height(4.dp))
                     Text(
-                        text = "$${String.format("%.2f", price)}",
+                        text = "$${price.formatPrice()}",
                         style = MaterialTheme.typography.headlineLarge,
                         fontWeight = FontWeight.Bold,
                     )
