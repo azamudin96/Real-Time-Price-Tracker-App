@@ -4,6 +4,9 @@ import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -11,6 +14,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -103,24 +107,85 @@ fun FeedScreen(
             )
         }
     ) { padding ->
-        LazyColumn(
+        Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(padding),
         ) {
-            items(
-                items = state.prices,
-                key = { it.symbol },
-            ) { stockPrice ->
-                PriceRow(
-                    stockPrice = stockPrice,
-                    onClick = { onAction(FeedAction.OnSymbolClick(stockPrice.symbol)) },
-                )
-                HorizontalDivider(
-                    color = MaterialTheme.colorScheme.outlineVariant,
-                    thickness = 0.5.dp,
-                )
+            // Connection status banner
+            ConnectionStatusBanner(
+                connectionState = state.connectionState,
+                isFeedActive = state.isFeedActive,
+            )
+
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+            ) {
+                items(
+                    items = state.prices,
+                    key = { it.symbol },
+                ) { stockPrice ->
+                    PriceRow(
+                        stockPrice = stockPrice,
+                        onClick = { onAction(FeedAction.OnSymbolClick(stockPrice.symbol)) },
+                    )
+                    HorizontalDivider(
+                        color = MaterialTheme.colorScheme.outlineVariant,
+                        thickness = 0.5.dp,
+                    )
+                }
             }
+        }
+    }
+}
+
+@Composable
+private fun ConnectionStatusBanner(
+    connectionState: ConnectionState,
+    isFeedActive: Boolean,
+    modifier: Modifier = Modifier,
+) {
+    val showBanner = isFeedActive && connectionState != ConnectionState.CONNECTED
+
+    AnimatedVisibility(
+        visible = showBanner,
+        enter = expandVertically(),
+        exit = shrinkVertically(),
+    ) {
+        val (backgroundColor, message) = when (connectionState) {
+            ConnectionState.CONNECTING -> Color(0xFFFFF3E0) to "Connecting to server..."
+            ConnectionState.ERROR -> Color(0xFFFFEBEE) to "Connection failed. Retrying..."
+            ConnectionState.DISCONNECTED -> Color(0xFFFFEBEE) to "Disconnected. Retrying..."
+            ConnectionState.CONNECTED -> Color.Transparent to ""
+        }
+        val textColor = when (connectionState) {
+            ConnectionState.CONNECTING -> Color(0xFFE65100)
+            else -> Color(0xFFC62828)
+        }
+
+        Row(
+            modifier = modifier
+                .fillMaxWidth()
+                .background(backgroundColor)
+                .padding(horizontal = 16.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            val dotColor = when (connectionState) {
+                ConnectionState.CONNECTING -> Color(0xFFFFC107)
+                else -> Color(0xFFF44336)
+            }
+            Box(
+                modifier = Modifier
+                    .size(8.dp)
+                    .clip(CircleShape)
+                    .background(dotColor),
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(
+                text = message,
+                style = MaterialTheme.typography.bodySmall,
+                color = textColor,
+            )
         }
     }
 }
