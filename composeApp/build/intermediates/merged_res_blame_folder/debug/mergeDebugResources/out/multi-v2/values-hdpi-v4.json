@@ -4,7 +4,7 @@
             "outputFile": "com.azam.pricetracker.composeApp-mergeDebugResources-45:/values-hdpi-v4/values-hdpi-v4.xml",
             "map": [
                 {
-                    "source": "/Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a2964b37f49cd907f657e8cc76cf8b8/transformed/appcompat-1.7.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "source": "/Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/01341fb37cb46881fabc92ae4a2a8032/transformed/appcompat-1.7.1/res/values-hdpi-v4/values-hdpi-v4.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
