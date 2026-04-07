@@ -4,6 +4,7 @@ import com.azam.pricetracker.prices.data.PriceRepositoryImpl
 import com.azam.pricetracker.prices.data.WebSocketPriceService
 import com.azam.pricetracker.prices.domain.PriceRepository
 import io.ktor.client.HttpClient
+import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.plugins.websocket.WebSockets
 import org.koin.core.module.Module
 import org.koin.core.module.dsl.singleOf
@@ -18,6 +19,11 @@ val pricesDataModule = module {
         HttpClient(get()) {
             install(WebSockets) {
                 pingIntervalMillis = 20_000L
+            }
+            install(HttpTimeout) {
+                connectTimeoutMillis = 30_000L
+                socketTimeoutMillis = 60_000L
+                requestTimeoutMillis = 30_000L
             }
         }
     }

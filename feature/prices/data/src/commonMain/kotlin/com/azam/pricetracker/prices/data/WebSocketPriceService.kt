@@ -1,6 +1,7 @@
 package com.azam.pricetracker.prices.data
 
 import co.touchlab.kermit.Logger
+import com.azam.pricetracker.prices.data.util.currentTimeMillis
 import com.azam.pricetracker.prices.domain.ConnectionState
 import com.azam.pricetracker.prices.domain.PriceUpdate
 import com.azam.pricetracker.prices.domain.StockSymbols
@@ -41,6 +42,7 @@ class WebSocketPriceService(
     private var sendJob: Job? = null
     private var receiveJob: Job? = null
     private var connectionJob: Job? = null
+    private var isRunning = false
 
     private val currentPrices = mutableMapOf<String, Double>().apply {
         StockSymbols.all.forEach { put(it.symbol, it.basePrice) }
@@ -48,12 +50,14 @@ class WebSocketPriceService(
 
     fun start() {
         if (connectionJob?.isActive == true) return
+        isRunning = true
         connectionJob = scope.launch {
-            connect()
+            connectWithRetry()
         }
     }
 
     fun stop() {
+        isRunning = false
         sendJob?.cancel()
         receiveJob?.cancel()
         connectionJob?.cancel()
@@ -66,48 +70,73 @@ class WebSocketPriceService(
         }
     }
 
+    private suspend fun connectWithRetry() {
+        var retryDelay = INITIAL_RETRY_DELAY_MS
+
+        while (isRunning) {
+            try {
+                connect()
+                // If connect() returns normally (connection closed), reset retry delay
+                retryDelay = INITIAL_RETRY_DELAY_MS
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Logger.e(e) { "WebSocket connection error" }
+                _connectionState.value = ConnectionState.ERROR
+            }
+
+            if (!isRunning) break
+
+            // Retry with exponential backoff
+            Logger.d { "Reconnecting in ${retryDelay / 1000}s..." }
+            _connectionState.value = ConnectionState.DISCONNECTED
+            delay(retryDelay)
+            retryDelay = (retryDelay * 2).coerceAtMost(MAX_RETRY_DELAY_MS)
+        }
+    }
+
     private suspend fun connect() {
         _connectionState.value = ConnectionState.CONNECTING
-        try {
-            val ws = httpClient.webSocketSession("wss://ws.postman-echo.com/raw")
-            session = ws
-            _connectionState.value = ConnectionState.CONNECTED
-            Logger.d { "WebSocket connected" }
+        Logger.d { "Connecting to WebSocket..." }
 
-            receiveJob = scope.launch {
-                try {
-                    for (frame in ws.incoming) {
-                        if (frame is Frame.Text) {
-                            val text = frame.readText()
-                            try {
-                                val update = json.decodeFromString<PriceUpdate>(text)
-                                _priceUpdates.emit(update)
-                            } catch (_: Exception) {
-                                Logger.w { "Failed to parse echo: $text" }
-                            }
+        val ws = httpClient.webSocketSession(WS_URL)
+        session = ws
+        _connectionState.value = ConnectionState.CONNECTED
+        Logger.d { "WebSocket connected" }
+
+        receiveJob = scope.launch {
+            try {
+                for (frame in ws.incoming) {
+                    if (frame is Frame.Text) {
+                        val text = frame.readText()
+                        try {
+                            val update = json.decodeFromString<PriceUpdate>(text)
+                            _priceUpdates.emit(update)
+                        } catch (_: Exception) {
+                            // Ignore non-JSON frames (e.g. welcome messages from some echo servers)
+                            Logger.d { "Ignoring non-JSON frame: ${text.take(50)}" }
                         }
                     }
-                } catch (e: CancellationException) {
-                    throw e
-                } catch (e: Exception) {
-                    Logger.e(e) { "WebSocket receive error" }
                 }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Logger.e(e) { "WebSocket receive error" }
             }
-
-            sendJob = scope.launch {
-                while (isActive) {
-                    sendPriceUpdates(ws)
-                    delay(SEND_INTERVAL_MS)
-                }
-            }
-
-            receiveJob?.join()
-        } catch (e: CancellationException) {
-            throw e
-        } catch (e: Exception) {
-            Logger.e(e) { "WebSocket connection error" }
-            _connectionState.value = ConnectionState.ERROR
         }
+
+        sendJob = scope.launch {
+            while (isActive) {
+                sendPriceUpdates(ws)
+                delay(SEND_INTERVAL_MS)
+            }
+        }
+
+        // Wait for receive job to complete (connection closed)
+        receiveJob?.join()
+        sendJob?.cancel()
+
+        Logger.d { "WebSocket connection closed" }
     }
 
     private suspend fun sendPriceUpdates(ws: WebSocketSession) {
@@ -123,7 +152,7 @@ class WebSocketPriceService(
             val update = PriceUpdate(
                 symbol = symbol.symbol,
                 price = newPrice,
-                timestamp = com.azam.pricetracker.prices.data.util.currentTimeMillis(),
+                timestamp = currentTimeMillis(),
             )
 
             try {
@@ -133,11 +162,15 @@ class WebSocketPriceService(
                 throw e
             } catch (e: Exception) {
                 Logger.w { "Failed to send update for ${symbol.symbol}: ${e.message}" }
+                return // Stop sending if connection is broken
             }
         }
     }
 
     companion object {
+        private const val WS_URL = "wss://ws.postman-echo.com/raw"
         private const val SEND_INTERVAL_MS = 2000L
+        private const val INITIAL_RETRY_DELAY_MS = 2000L
+        private const val MAX_RETRY_DELAY_MS = 30000L
     }
 }
