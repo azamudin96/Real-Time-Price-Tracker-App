@@ -1,16 +1,16 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml:2:13-83
-INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml:2:13-83
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml:2:13-83
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml:2:13-83
 	package
-		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml
 	xmlns:android
-		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml:2:23-81
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml:2:23-81
 uses-sdk
-INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml reason: use-sdk injection requested
-INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml
-INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml reason: use-sdk injection requested
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml
 	android:targetSdkVersion
-		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml
 	android:minSdkVersion
-		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2123854800353528682.xml
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest1259375750242791651.xml
