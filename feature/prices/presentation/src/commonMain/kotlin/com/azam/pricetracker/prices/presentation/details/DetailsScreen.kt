@@ -43,6 +43,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.azam.pricetracker.prices.domain.PriceChange
+import com.azam.pricetracker.prices.presentation.components.ConnectionStatusBanner
 import kotlinx.coroutines.delay
 import org.koin.compose.viewmodel.koinViewModel
 
@@ -91,9 +92,19 @@ fun DetailsScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(padding)
-                .padding(16.dp),
+                .padding(padding),
         ) {
+            // Connection status banner
+            ConnectionStatusBanner(
+                connectionState = state.connectionState,
+                isFeedActive = state.isFeedActive,
+            )
+
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(16.dp),
+            ) {
             // Company name
             Text(
                 text = state.companyName,
@@ -124,6 +135,7 @@ fun DetailsScreen(
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
+            }
         }
     }
 }

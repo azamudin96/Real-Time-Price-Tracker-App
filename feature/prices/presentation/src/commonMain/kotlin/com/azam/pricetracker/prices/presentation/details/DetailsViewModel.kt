@@ -7,6 +7,7 @@ import com.azam.pricetracker.prices.domain.PriceRepository
 import com.azam.pricetracker.prices.domain.StockSymbols
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
@@ -22,7 +23,16 @@ class DetailsViewModel(
     private var hasLoadedInitialData = false
 
     private val _state = MutableStateFlow(DetailsState())
-    val state = _state
+    val state = combine(
+        _state,
+        priceRepository.connectionState,
+        priceRepository.isFeedActive,
+    ) { currentState, connectionState, isFeedActive ->
+        currentState.copy(
+            connectionState = connectionState,
+            isFeedActive = isFeedActive,
+        )
+    }
         .onStart {
             if (!hasLoadedInitialData) {
                 loadSymbolInfo()

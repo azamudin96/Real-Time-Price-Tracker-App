@@ -51,6 +51,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.azam.pricetracker.core.presentation.util.ObserveAsEvents
 import com.azam.pricetracker.prices.domain.ConnectionState
+import com.azam.pricetracker.prices.presentation.components.ConnectionStatusBanner
 import com.azam.pricetracker.prices.domain.PriceChange
 import com.azam.pricetracker.prices.domain.StockPrice
 import kotlinx.coroutines.delay
@@ -135,57 +136,6 @@ fun FeedScreen(
                     )
                 }
             }
-        }
-    }
-}
-
-@Composable
-private fun ConnectionStatusBanner(
-    connectionState: ConnectionState,
-    isFeedActive: Boolean,
-    modifier: Modifier = Modifier,
-) {
-    val showBanner = isFeedActive && connectionState != ConnectionState.CONNECTED
-
-    AnimatedVisibility(
-        visible = showBanner,
-        enter = expandVertically(),
-        exit = shrinkVertically(),
-    ) {
-        val (backgroundColor, message) = when (connectionState) {
-            ConnectionState.CONNECTING -> Color(0xFFFFF3E0) to "Connecting to server..."
-            ConnectionState.ERROR -> Color(0xFFFFEBEE) to "Connection failed. Retrying..."
-            ConnectionState.DISCONNECTED -> Color(0xFFFFEBEE) to "Disconnected. Retrying..."
-            ConnectionState.CONNECTED -> Color.Transparent to ""
-        }
-        val textColor = when (connectionState) {
-            ConnectionState.CONNECTING -> Color(0xFFE65100)
-            else -> Color(0xFFC62828)
-        }
-
-        Row(
-            modifier = modifier
-                .fillMaxWidth()
-                .background(backgroundColor)
-                .padding(horizontal = 16.dp, vertical = 10.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            val dotColor = when (connectionState) {
-                ConnectionState.CONNECTING -> Color(0xFFFFC107)
-                else -> Color(0xFFF44336)
-            }
-            Box(
-                modifier = Modifier
-                    .size(8.dp)
-                    .clip(CircleShape)
-                    .background(dotColor),
-            )
-            Spacer(modifier = Modifier.width(8.dp))
-            Text(
-                text = message,
-                style = MaterialTheme.typography.bodySmall,
-                color = textColor,
-            )
         }
     }
 }
