@@ -13,6 +13,7 @@ navigation = "2.9.0-beta04"
 # Kotlinx
 kotlinx-coroutines = "1.10.2"
 kotlinx-serialization = "1.10.0"
+kotlinx-datetime = "0.7.1"
 
 # Koin
 koin = "4.2.0"
@@ -36,6 +37,7 @@ targetSdk = "36"
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinx-coroutines" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinx-datetime" }
 
 # Compose Lifecycle
 lifecycle-viewmodel-compose = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "compose-lifecycle" }
