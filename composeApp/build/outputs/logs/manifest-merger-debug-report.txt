@@ -1,0 +1,488 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:2:1-30:12
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:2:1-30:12
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:2:1-30:12
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:2:1-30:12
+MERGED from [:feature:prices:presentation] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f0f74e4437d65efb6682e1e2300c411b/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-compose-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7cc33754b6b5faa4a6878010628ccf53/transformed/koin-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/5b60d877d347db5891c9d37788457ade/transformed/koin-android-4.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c79054f5164826a1699b0f8671856f37/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a2964b37f49cd907f657e8cc76cf8b8/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.8.9] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/122609ed544bbbf57c47884c1d734b96/transformed/fragment-1.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment-ktx:1.8.9] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a5d56906e14bd14cae60b594df22f782/transformed/fragment-ktx-1.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a914d43ade39dd520d37dbc2b9836a9b/transformed/navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/87942938c7a622f41dc3d8ff9afdff53/transformed/navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/1144ec31c82a039969163c2ee12e11fd/transformed/navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/53ee05768968d5bd4d8c62b496c142d0/transformed/activity-1.13.0/AndroidManifest.xml:17:1-22:12
+MERGED from [:core:presentation] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/core/presentation/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:2:1-16:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c30c071571cfb9fcc455e8a0bdd23eab/transformed/navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/440b8246b2d48bc15fc7588ae316f47f/transformed/navigationevent-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/54e8d06ff7fea2ccbca883cb7ddd24d8/transformed/material3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple-android:1.9.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/50e04ba7b99c5cdf0b2e74732b3e96c1/transformed/material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3e5857422c5384c7470935c426b34ce3/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6e7082f84f6661b2325d77914b9d76cb/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9b9e5a42c11954fd01d8975ee4a4f381/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/16d04953421659dc601b3dd6c5a16798/transformed/foundation/AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c4cf1e14d284f05cfbd76c85afb4a9e6/transformed/ui-backhandler-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6aeae6c0f2aadbbf941e25077fad0107/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3f9f8bc9a980dee40d66b71987983c6e/transformed/runtime-retain/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/161ac28ecc1edaec0d7eb6fab3674a45/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f103352d5cb568fe696e1fa04be973ef/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/52a39deff9d00aa0cc83c3b996256889/transformed/ui-graphics/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a5ca2e926f9ae9f71355ed100a71f7d/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/28fdf34979ab155949534f80ff9effcd/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8a207117646f50b02afab288f415a624/transformed/koin-core-viewmodel-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.6.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/353309ac6fea49f9645e65c52ab7433f/transformed/transition-1.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7ed0d39a0fcca468d32848d405006223/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84242a2c151dc1ce577e5804ca658f3e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84bf2d8d974ac25180149b9e189cf5e2/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9a78098cf7cfa38f62598185bcb323e7/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/12e4bdab266ec8f718c8f5d7a6612e49/transformed/core-ktx-1.18.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ba34f986875e03f4bd00212a988732a3/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/5ec72763d6a414ae0a062bf5ffa0b1a0/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a8399020c5cd5c904a1328190f497c99/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f956e8889c22a8a46af417fa409ff076/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/adc4ed2c8b3e7a9cda496ad979c62326/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/e4d12e9c66409e7f26d979a730bf99f9/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/dac640c182a97639438dffecd1328d92/transformed/window-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ffb2f6c42a518e08817a6dab79aff8e6/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/af82661b259e632f4f41301449061610/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/54daa67c093e16a93a62c40babd36eed/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/32cebd1ff73014f03576d1c1b1ac5730/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84117ea129abaaf61c463426881e5848/transformed/lifecycle-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/de6e3fdfb5f25bbac8d761bc55215b17/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/d3e871fcd3bd21f06711d65ed4fff9ab/transformed/lifecycle-viewmodel/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0ef26d2592cbdb7cf848f6376ed323fb/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9833b94b747cd61032981e013c29362d/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/49c85243c94f5bb18243aa2d1028cbb4/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/4d9e74175f479eb350c91deae5471af4/transformed/savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6b533a832f1b904483ecaa685219a9e3/transformed/savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3d1c00d41fd3b050835751807588e806/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/fe2e8cd779737951bbcf7aa453a1a2ac/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c00b360a895f8bf2f1edb3856e921d5a/transformed/lifecycle-runtime-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/86bf74af80444ce707df5e0dbc5e5a80/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0cf97cac98bd76ee167e85ea3a4b3024/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c3ee30e370f95dd47c2a66458ace2fdc/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/22eb5fae730aa7d4c66c5529f795c95d/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ae2a431dfd4a091877b286ab38cf6361/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/fd582dd9f7acb40decc8a5834fb868ba/transformed/ui/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0e096ae17c508d2234b85f32c554e504/transformed/activity-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/459992bf0f35411cdf5cc0710ac76ffe/transformed/activity-compose-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [:feature:prices:data] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/data/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:feature:prices:domain] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/domain/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:core:domain] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/core/domain/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/1f21279e0608fa2a5ae60af63feecc70/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [co.touchlab:kermit-android-debug:2.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/4f7c315ba41a18209bd7f1746a1d9629/transformed/kermit-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3403a9e7c6a1a68f645a5ea6b873bb57/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/90816d313b6b1b3e7b30eca3c0c5cb66/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:2:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/da08cb8b4d0e3d09819beabbf8470b10/transformed/startup-runtime-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/e665bb2dc326f804ed76b4f4cfa4e5ca/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/bf52bc1d955d7246599ed3c1820fa610/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/eee5dd2a62b1aa49b0d0cbf565fa119b/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/77eb0775b91cba967155fcbb9397bb35/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/b644eddcde98f0d31f2b303d7ac64d37/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7c7000e7a0c1cffe8a87912736a2e645/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/992cbb144a49f36ab4dd5f14eb8b5d94/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [co.touchlab:kermit-core-android-debug:2.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/d8ae07f6234c08da24ba9f670426fd6d/transformed/kermit-core-debug/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:4:5-67
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:8:5-67
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:4:22-64
+application
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:6:5-29:19
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:6:5-29:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/90816d313b6b1b3e7b30eca3c0c5cb66/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/90816d313b6b1b3e7b30eca3c0c5cb66/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:10:5-20:19
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:10:5-20:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/da08cb8b4d0e3d09819beabbf8470b10/transformed/startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/da08cb8b4d0e3d09819beabbf8470b10/transformed/startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+	android:extractNativeLibs
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:9:9-41
+	android:allowBackup
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:11:9-72
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:7:9-40
+activity#com.azam.pricetracker.MainActivity
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:12:9-28:20
+	android:windowSoftInputMode
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:15:13-55
+	android:exported
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:14:13-36
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:13:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:16:13-19:29
+action#android.intent.action.MAIN
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:17:17-69
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:17:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:18:17-77
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:18:27-74
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:symbol+data:scheme:stocks
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:20:13-27:29
+action#android.intent.action.VIEW
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:21:17-69
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:21:25-66
+category#android.intent.category.DEFAULT
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:22:17-76
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:22:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:23:17-78
+	android:name
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:23:27-75
+data
+ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:24:17-26:45
+	android:host
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:26:21-42
+	android:scheme
+		ADDED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml:25:21-44
+uses-sdk
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+MERGED from [:feature:prices:presentation] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:feature:prices:presentation] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/presentation/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f0f74e4437d65efb6682e1e2300c411b/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f0f74e4437d65efb6682e1e2300c411b/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7cc33754b6b5faa4a6878010628ccf53/transformed/koin-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7cc33754b6b5faa4a6878010628ccf53/transformed/koin-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/5b60d877d347db5891c9d37788457ade/transformed/koin-android-4.2.0/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/5b60d877d347db5891c9d37788457ade/transformed/koin-android-4.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c79054f5164826a1699b0f8671856f37/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c79054f5164826a1699b0f8671856f37/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a2964b37f49cd907f657e8cc76cf8b8/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a2964b37f49cd907f657e8cc76cf8b8/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.9] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/122609ed544bbbf57c47884c1d734b96/transformed/fragment-1.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.9] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/122609ed544bbbf57c47884c1d734b96/transformed/fragment-1.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.9] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a5d56906e14bd14cae60b594df22f782/transformed/fragment-ktx-1.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.9] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a5d56906e14bd14cae60b594df22f782/transformed/fragment-ktx-1.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a914d43ade39dd520d37dbc2b9836a9b/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a914d43ade39dd520d37dbc2b9836a9b/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/87942938c7a622f41dc3d8ff9afdff53/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/87942938c7a622f41dc3d8ff9afdff53/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/1144ec31c82a039969163c2ee12e11fd/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/1144ec31c82a039969163c2ee12e11fd/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/53ee05768968d5bd4d8c62b496c142d0/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/53ee05768968d5bd4d8c62b496c142d0/transformed/activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [:core:presentation] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/core/presentation/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:core:presentation] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/core/presentation/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c30c071571cfb9fcc455e8a0bdd23eab/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c30c071571cfb9fcc455e8a0bdd23eab/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/440b8246b2d48bc15fc7588ae316f47f/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/440b8246b2d48bc15fc7588ae316f47f/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/54e8d06ff7fea2ccbca883cb7ddd24d8/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/54e8d06ff7fea2ccbca883cb7ddd24d8/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/50e04ba7b99c5cdf0b2e74732b3e96c1/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/50e04ba7b99c5cdf0b2e74732b3e96c1/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3e5857422c5384c7470935c426b34ce3/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3e5857422c5384c7470935c426b34ce3/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6e7082f84f6661b2325d77914b9d76cb/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6e7082f84f6661b2325d77914b9d76cb/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9b9e5a42c11954fd01d8975ee4a4f381/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9b9e5a42c11954fd01d8975ee4a4f381/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/16d04953421659dc601b3dd6c5a16798/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/16d04953421659dc601b3dd6c5a16798/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c4cf1e14d284f05cfbd76c85afb4a9e6/transformed/ui-backhandler-debug/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.9.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c4cf1e14d284f05cfbd76c85afb4a9e6/transformed/ui-backhandler-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6aeae6c0f2aadbbf941e25077fad0107/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6aeae6c0f2aadbbf941e25077fad0107/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3f9f8bc9a980dee40d66b71987983c6e/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3f9f8bc9a980dee40d66b71987983c6e/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/161ac28ecc1edaec0d7eb6fab3674a45/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/161ac28ecc1edaec0d7eb6fab3674a45/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f103352d5cb568fe696e1fa04be973ef/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f103352d5cb568fe696e1fa04be973ef/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/52a39deff9d00aa0cc83c3b996256889/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/52a39deff9d00aa0cc83c3b996256889/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a5ca2e926f9ae9f71355ed100a71f7d/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a5ca2e926f9ae9f71355ed100a71f7d/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/28fdf34979ab155949534f80ff9effcd/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/28fdf34979ab155949534f80ff9effcd/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8a207117646f50b02afab288f415a624/transformed/koin-core-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8a207117646f50b02afab288f415a624/transformed/koin-core-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/353309ac6fea49f9645e65c52ab7433f/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/353309ac6fea49f9645e65c52ab7433f/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7ed0d39a0fcca468d32848d405006223/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7ed0d39a0fcca468d32848d405006223/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84242a2c151dc1ce577e5804ca658f3e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84242a2c151dc1ce577e5804ca658f3e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84bf2d8d974ac25180149b9e189cf5e2/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84bf2d8d974ac25180149b9e189cf5e2/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9a78098cf7cfa38f62598185bcb323e7/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9a78098cf7cfa38f62598185bcb323e7/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/12e4bdab266ec8f718c8f5d7a6612e49/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/12e4bdab266ec8f718c8f5d7a6612e49/transformed/core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ba34f986875e03f4bd00212a988732a3/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ba34f986875e03f4bd00212a988732a3/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/5ec72763d6a414ae0a062bf5ffa0b1a0/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/5ec72763d6a414ae0a062bf5ffa0b1a0/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a8399020c5cd5c904a1328190f497c99/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a8399020c5cd5c904a1328190f497c99/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f956e8889c22a8a46af417fa409ff076/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/f956e8889c22a8a46af417fa409ff076/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/adc4ed2c8b3e7a9cda496ad979c62326/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/adc4ed2c8b3e7a9cda496ad979c62326/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/e4d12e9c66409e7f26d979a730bf99f9/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/e4d12e9c66409e7f26d979a730bf99f9/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/dac640c182a97639438dffecd1328d92/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/dac640c182a97639438dffecd1328d92/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ffb2f6c42a518e08817a6dab79aff8e6/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ffb2f6c42a518e08817a6dab79aff8e6/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/af82661b259e632f4f41301449061610/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/af82661b259e632f4f41301449061610/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/54daa67c093e16a93a62c40babd36eed/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/54daa67c093e16a93a62c40babd36eed/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/32cebd1ff73014f03576d1c1b1ac5730/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/32cebd1ff73014f03576d1c1b1ac5730/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84117ea129abaaf61c463426881e5848/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/84117ea129abaaf61c463426881e5848/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/de6e3fdfb5f25bbac8d761bc55215b17/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/de6e3fdfb5f25bbac8d761bc55215b17/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/d3e871fcd3bd21f06711d65ed4fff9ab/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/d3e871fcd3bd21f06711d65ed4fff9ab/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0ef26d2592cbdb7cf848f6376ed323fb/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0ef26d2592cbdb7cf848f6376ed323fb/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9833b94b747cd61032981e013c29362d/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/9833b94b747cd61032981e013c29362d/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/49c85243c94f5bb18243aa2d1028cbb4/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/49c85243c94f5bb18243aa2d1028cbb4/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/4d9e74175f479eb350c91deae5471af4/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/4d9e74175f479eb350c91deae5471af4/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6b533a832f1b904483ecaa685219a9e3/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/6b533a832f1b904483ecaa685219a9e3/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3d1c00d41fd3b050835751807588e806/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3d1c00d41fd3b050835751807588e806/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/fe2e8cd779737951bbcf7aa453a1a2ac/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/fe2e8cd779737951bbcf7aa453a1a2ac/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c00b360a895f8bf2f1edb3856e921d5a/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c00b360a895f8bf2f1edb3856e921d5a/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/86bf74af80444ce707df5e0dbc5e5a80/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/86bf74af80444ce707df5e0dbc5e5a80/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0cf97cac98bd76ee167e85ea3a4b3024/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0cf97cac98bd76ee167e85ea3a4b3024/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c3ee30e370f95dd47c2a66458ace2fdc/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/c3ee30e370f95dd47c2a66458ace2fdc/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/22eb5fae730aa7d4c66c5529f795c95d/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/22eb5fae730aa7d4c66c5529f795c95d/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ae2a431dfd4a091877b286ab38cf6361/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/ae2a431dfd4a091877b286ab38cf6361/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/fd582dd9f7acb40decc8a5834fb868ba/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.10.5] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/fd582dd9f7acb40decc8a5834fb868ba/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0e096ae17c508d2234b85f32c554e504/transformed/activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/0e096ae17c508d2234b85f32c554e504/transformed/activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/459992bf0f35411cdf5cc0710ac76ffe/transformed/activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/459992bf0f35411cdf5cc0710ac76ffe/transformed/activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [:feature:prices:data] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/data/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:feature:prices:data] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/data/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:feature:prices:domain] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/domain/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:feature:prices:domain] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/feature/prices/domain/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:core:domain] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/core/domain/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:core:domain] /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/core/domain/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/1f21279e0608fa2a5ae60af63feecc70/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/1f21279e0608fa2a5ae60af63feecc70/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-android-debug:2.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/4f7c315ba41a18209bd7f1746a1d9629/transformed/kermit-debug/AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-android-debug:2.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/4f7c315ba41a18209bd7f1746a1d9629/transformed/kermit-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3403a9e7c6a1a68f645a5ea6b873bb57/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/3403a9e7c6a1a68f645a5ea6b873bb57/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/90816d313b6b1b3e7b30eca3c0c5cb66/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/90816d313b6b1b3e7b30eca3c0c5cb66/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:6:5-44
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:6:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/da08cb8b4d0e3d09819beabbf8470b10/transformed/startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/da08cb8b4d0e3d09819beabbf8470b10/transformed/startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/e665bb2dc326f804ed76b4f4cfa4e5ca/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/e665bb2dc326f804ed76b4f4cfa4e5ca/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/bf52bc1d955d7246599ed3c1820fa610/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/bf52bc1d955d7246599ed3c1820fa610/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/eee5dd2a62b1aa49b0d0cbf565fa119b/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/eee5dd2a62b1aa49b0d0cbf565fa119b/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/77eb0775b91cba967155fcbb9397bb35/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/77eb0775b91cba967155fcbb9397bb35/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/b644eddcde98f0d31f2b303d7ac64d37/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/b644eddcde98f0d31f2b303d7ac64d37/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7c7000e7a0c1cffe8a87912736a2e645/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/7c7000e7a0c1cffe8a87912736a2e645/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/992cbb144a49f36ab4dd5f14eb8b5d94/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/992cbb144a49f36ab4dd5f14eb8b5d94/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-core-android-debug:2.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/d8ae07f6234c08da24ba9f670426fd6d/transformed/kermit-core-debug/AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-core-android-debug:2.1.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/d8ae07f6234c08da24ba9f670426fd6d/transformed/kermit-core-debug/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/muhamadazamudindollah/Documents/multibank-assesment/Real-Time-Price-Tracker-App/composeApp/src/androidMain/AndroidManifest.xml
+provider#org.jetbrains.compose.resources.AndroidContextProvider
+ADDED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:8:9-13:20
+	android:enabled
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:11:13-35
+	android:authorities
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:10:13-84
+	android:exported
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.10.3] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/17068d1c264f0d43ffcd1e424afc1a21/transformed/library-release/AndroidManifest.xml:9:13-82
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2d99488a9cab33b1e6118f8a6fceb568/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:11:9-19:20
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:11:9-19:20
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/da08cb8b4d0e3d09819beabbf8470b10/transformed/startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/da08cb8b4d0e3d09819beabbf8470b10/transformed/startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/98cda7d7d646eed1234509f0b333deef/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+permission#com.azam.pricetracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+uses-permission#com.azam.pricetracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a4c4065346f168b162d9c3a5ddc94f78/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/8bb7ec41ef1e1a33de9c222057deea36/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/85b5595449b15584e80a5664afda657f/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+meta-data#okhttp3.internal.platform.PlatformInitializer
+ADDED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:16:13-18:52
+	android:value
+		ADDED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:18:17-49
+	android:name
+		ADDED from [com.squareup.okhttp3:okhttp-android:5.3.2] /Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/a0c6f9bd33ea42a4c29da62870fd7b9f/transformed/okhttp-release/AndroidManifest.xml:17:17-77

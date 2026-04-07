@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.azam.pricetracker.composeApp-mergeDebugResources-45:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "/Users/muhamadazamudindollah/.gradle/caches/8.14.3/transforms/2a2964b37f49cd907f657e8cc76cf8b8/transformed/appcompat-1.7.1/res/values-ldltr-v21/values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}
