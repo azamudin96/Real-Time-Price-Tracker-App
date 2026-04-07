@@ -1,1 +1,0 @@
-com.azam.pricetracker.feature.prices.presentation
